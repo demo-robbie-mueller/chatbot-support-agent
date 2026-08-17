@@ -1,0 +1,4 @@
+*.cshtml linguist-language=C#
+wwwroot/lib/** linguist-vendored=true
+wwwroot/js/** linguist-vendored=false
+wwwroot/js/** linguist-generated=false
